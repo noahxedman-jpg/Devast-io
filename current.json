@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "release": "f606d332ecccfd5b2a67c8fed6ca12d6beebcdea4e39d408bba8a994270caade",
-  "raw_sha256": "9d767d2b08c41ad52077cd0e940b9d1e4877c2b2e6352fef5310decf064f025b",
+  "release": "a8e564c235411a2d04aff30c876727b32210191be3555ffcd30f9f1045e1aab4",
+  "raw_sha256": "793b12a6418b8d90f0a8a6c55ca584319987d258edefc0d124436fb4a32efb92",
   "inputs_sha256": "c17498993c77d9907787f10249e836d01fdc5df5cda10b509d17408bef4c316e",
-  "output_sha256": "dcb74e6141d71f17bd8ca7cc3b030e6264908186ceaad6bc4db8a9fe61f144ec",
-  "script": "versions/f606d332ecccfd5b2a67c8fed6ca12d6beebcdea4e39d408bba8a994270caade/game.modded.js",
-  "source_url": "https://devast.io/js/Zol0tM40oItJOGYSBLOa.js",
+  "output_sha256": "15b4a33d33fe29c90626f2c04ea6c12d86ec5d20618819e2f19f827233edd069",
+  "script": "versions/a8e564c235411a2d04aff30c876727b32210191be3555ffcd30f9f1045e1aab4/game.modded.js",
+  "source_url": "https://devast.io/js/3hONSELIhg15n39vJOOoXKx5qk.js",
   "source_candidates": [
-    "https://devast.io/js/Zol0tM40oItJOGYSBLOa.js"
+    "https://devast.io/js/3hONSELIhg15n39vJOOoXKx5qk.js"
   ],
-  "activated_at": "2026-12-14T01:06:51.131269+00:00",
-  "previous_release": "551c91dfff799e5e0721a8d21488da880cea2f811c1b224f79cdf1a5c3e135d1",
+  "activated_at": "2026-12-14T19:54:36.316645+00:00",
+  "previous_release": "f606d332ecccfd5b2a67c8fed6ca12d6beebcdea4e39d408bba8a994270caade",
   "validation": "passed",
   "live_server": "not_tested",
   "publication": "github",
